@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Airport Management System</title>
+
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+
+
+<div class="topbar">
+    <div class="brand">
+        ✈ AEROLUX
+        <span>AVIATION MANAGEMENT</span>
+    </div>
+    <div class="admin-badge">ADMIN DASHBOARD</div>
+</div>
+
+<div class="hero-banner">
+    <div>
+        <p>WELCOME TO AEROLUX</p>
+        <h1>Flight Management</h1>
+        <span>Manage your flights with elegance and efficiency.</span>
+    </div>
+</div>
+
+
+    <div class="container">
+
+        <h1>Airport Management System</h1>
+        <p class="subtitle">Flight Management Dashboard</p>
+
+        <!-- Flight Form -->
+
+        <div class="form-container">
+
+            <h2>Flight Details</h2>
+
+            <form id="flightForm">
+
+                <div class="form-group">
+                    <label>Flight Number</label>
+                    <input type="text" id="flightNumber"
+                        placeholder="Enter flight number" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Airline Name</label>
+                    <input type="text" id="airlineName"
+                        placeholder="Enter airline name" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Source</label>
+                    <input type="text" id="source"
+                        placeholder="Enter source city" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Destination</label>
+                    <input type="text" id="destination"
+                        placeholder="Enter destination" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Departure Time</label>
+                    <input type="time" id="departureTime" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Arrival Time</label>
+                    <input type="time" id="arrivalTime" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Flight Status</label>
+                    <select id="flightStatus" required>
+                        <option value="">Select Status</option>
+                        <option value="Scheduled">Scheduled</option>
+                        <option value="Boarding">Boarding</option>
+                        <option value="Departed">Departed</option>
+                        <option value="Cancelled">Cancelled</option>
+                    </select>
+                </div>
+
+                <div class="btn-group">
+
+                    <button type="submit" id="addFlightBtn">
+                        Add Flight
+                    </button>
+
+                    <button type="button" id="updateFlightBtn" class= 'd-none'>
+                        Update Flight
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+
+        <!-- Flight Table -->
+
+        <div class="table-container">
+
+            <h2>Flight Records</h2>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Sr.No</th>
+                        <th>Flight No.</th>
+                        <th>Airline</th>
+                        <th>Source</th>
+                        <th>Destination</th>
+                        <th>Departure</th>
+                        <th>Arrival</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="flightContainer"></tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+     
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./assets/js/app.js"></script>
+
+</body>
+</html>
